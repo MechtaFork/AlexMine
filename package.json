@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "description": "Cube World (Кубический мир): a voxel sandbox in one HTML page, three.js, works offline",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/AlexMine/",
-  "repository": { "type": "git", "url": "git+https://github.com/ALEXalesha/AlexMine.git" },
+  "homepage": "https://mechtafork.github.io/AlexMine/",
+  "repository": { "type": "git", "url": "git+https://github.com/MechtaFork/AlexMine.git" },
   "scripts": {
     "test": "playwright test",
     "screenshots": "node tools/screenshots.js"
